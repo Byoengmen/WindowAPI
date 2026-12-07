@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Guardian_Tales/Guardian_Tales.vcxproj" Id="7625effa-f410-4f02-97d1-e383ad1f68ea" />
+</Solution>
