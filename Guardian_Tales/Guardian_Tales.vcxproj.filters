@@ -1,0 +1,616 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Code">
+      <UniqueIdentifier>{f3f74e19-fc2e-46fc-bab0-f83552a2e8c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\00. MainGame">
+      <UniqueIdentifier>{2e2961a0-d631-4b0d-9bb2-30467ce959f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design">
+      <UniqueIdentifier>{3ae8a2f8-973b-43dc-90ed-5bf02b64ef3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager">
+      <UniqueIdentifier>{85aba707-9bf9-4bcf-ab16-1cbe8236a0f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\00. KeyManager %28end%29">
+      <UniqueIdentifier>{7044f7e0-61cd-47b6-8bef-2dc8461dc214}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\00. Singleton %28end%29">
+      <UniqueIdentifier>{28d4b18d-b1df-415d-afc0-ccdda0a375ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\02. AbstractFactory">
+      <UniqueIdentifier>{0e674e3d-d408-40b3-a74f-b01ae0544359}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\01. ObjectManager">
+      <UniqueIdentifier>{889b37bc-b04c-492f-a1ac-bc74d4fa6dd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\02. SceneManager">
+      <UniqueIdentifier>{d8ccbd60-7ce8-44b6-99f1-a062b58bb1b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\03. RoomManager">
+      <UniqueIdentifier>{59f16249-2b02-48f2-af19-49e28946d1b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\06. TileManager">
+      <UniqueIdentifier>{100a69d7-5104-4651-8d30-80ec54df3437}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\07. CollisionManager">
+      <UniqueIdentifier>{f4a61928-54ac-401c-bcdc-a5f064f4a652}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene">
+      <UniqueIdentifier>{d058b4b6-7abb-4b52-9055-a5cabc6721b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object">
+      <UniqueIdentifier>{1e638f27-d114-4562-a101-e78af0cdd37b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room">
+      <UniqueIdentifier>{5afa6297-2f5d-469c-9127-d12bc0def192}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\05. Tile">
+      <UniqueIdentifier>{efe9671d-15d4-4e1a-b68c-5567f0c24306}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\04. ScrollManager %28end%29">
+      <UniqueIdentifier>{5c012582-47f1-466f-9c24-46b1bf42479e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\05. BmpManager %28end%29">
+      <UniqueIdentifier>{56463cac-d216-442f-b31c-1b4e35d457c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\05. BmpManager %28end%29\00. Bmp %28end%29">
+      <UniqueIdentifier>{235fb620-28c7-48cc-a792-e6e3ac2b098f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\00. Player">
+      <UniqueIdentifier>{9794880f-0f6a-4b52-bd38-6f25ff32f45f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\01. Monster">
+      <UniqueIdentifier>{9d0c2c16-8a23-4a81-9826-e4901c20d1ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\03. Item">
+      <UniqueIdentifier>{e2af2755-c87c-47d1-93ff-cb3dbc070d3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\04. NPC">
+      <UniqueIdentifier>{7472de63-6802-4a96-80ca-18d3afcb8324}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room\00. Tutorial">
+      <UniqueIdentifier>{454faae6-0224-4881-8f5d-d96b1936f762}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room\01. Puzzle_1">
+      <UniqueIdentifier>{142bd7f4-472d-41d6-882e-cad7fa9b0d52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room\02. Puzzle_2">
+      <UniqueIdentifier>{a46a36e1-905f-4767-9173-9fca54ee60dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room\03. Fight">
+      <UniqueIdentifier>{3d35401c-9805-425c-a462-a0bf96d67254}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\04. Room\04. Boss">
+      <UniqueIdentifier>{1a555fb1-784b-4118-b51c-26237fbf4661}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\01. Title">
+      <UniqueIdentifier>{74210eae-8e7f-46ba-b0d2-cc912832532a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\02. InGame">
+      <UniqueIdentifier>{1c7794fe-eed1-48a0-9534-f99c1eac081a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\03. Editor">
+      <UniqueIdentifier>{bfee0f9e-6164-49a6-ab20-716c9928d8c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\04. Clear">
+      <UniqueIdentifier>{028a1a51-e9f0-42d3-b5d4-d3e4213047e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\05. Over">
+      <UniqueIdentifier>{2b93743c-72f0-45b4-a700-5844a5882308}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\03. Scene\00. Logo">
+      <UniqueIdentifier>{487cc50b-bea4-43e2-ad4d-73a1f661c59b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\08. UIManager">
+      <UniqueIdentifier>{789181db-7f0f-4f40-b6fa-8680defe47cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI">
+      <UniqueIdentifier>{4c3a1a08-a142-46d0-b3eb-295be752a249}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\00. Map">
+      <UniqueIdentifier>{518209be-8681-4646-9f63-1ffe1c71c6b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\01. Virtual_Pad">
+      <UniqueIdentifier>{27b3126f-bf94-4563-9bd3-a8b65111ccbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\02. Item_Count">
+      <UniqueIdentifier>{1539c542-bb84-4dd9-bf23-246f0974fb61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\01. Monster\00. Goblin">
+      <UniqueIdentifier>{20f73101-e8aa-4478-8e30-b9372df61a6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\05. Tile\00. Coll_Tile">
+      <UniqueIdentifier>{0db1d14e-eb9a-4660-bda9-acdf93eb91c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\05. Tile\01. Interaction_Tile">
+      <UniqueIdentifier>{82ec0467-b237-463a-b2ae-316c7e882b58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\01. Monster\01. Orc">
+      <UniqueIdentifier>{4fe689f3-4add-4da1-aee8-1135395941fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\01. Monster\02. Slime">
+      <UniqueIdentifier>{14e07c9d-af6a-471e-a9a8-9f013c477437}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\01. Monster\03. Boss">
+      <UniqueIdentifier>{7ccef2e3-53bc-4428-98d0-9ecb4dff3f59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\09. TimeManager">
+      <UniqueIdentifier>{cf7ad067-0819-412b-8a1e-f84b12e24a07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\03. Menu_Button">
+      <UniqueIdentifier>{f96e66d6-5f6e-479c-89dd-5860c3649411}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object">
+      <UniqueIdentifier>{3df4e965-87ba-473a-b257-50aca77ca488}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object\00. Block">
+      <UniqueIdentifier>{7610353b-8ece-48a1-a5c5-f39025a60d0d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object\01. Rock">
+      <UniqueIdentifier>{1dd5121f-6748-434f-920c-76898f52d325}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\10. SoundManager">
+      <UniqueIdentifier>{2f3b11f2-6749-4eae-a61f-46846d8ea840}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\04. Hp_Bar">
+      <UniqueIdentifier>{ae8af273-a60d-46e0-8b9d-d34bcc291781}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\05. Bomb">
+      <UniqueIdentifier>{1a08398c-5e80-4e1e-b3bc-13109b2ad250}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\05. Profile">
+      <UniqueIdentifier>{b334546e-1b12-4772-bc05-e041f78668e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object\02. Button">
+      <UniqueIdentifier>{9c3ac12a-9169-4ec4-bafd-90fc96d05630}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object\03. Gate">
+      <UniqueIdentifier>{9a147a31-e101-48e2-9d57-43dd22624e92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\06. Inventory">
+      <UniqueIdentifier>{7059e645-267a-4623-a8d4-2be52531d626}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\06. CEffect">
+      <UniqueIdentifier>{9bfdca90-df08-40e6-9fe6-d36752d39c82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\07. Wave">
+      <UniqueIdentifier>{053b709c-d986-4c68-9cff-5109df709131}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\02. Interactable Object\04. Moument">
+      <UniqueIdentifier>{d63274da-bf22-4380-aebc-7b3d2131522d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\08. Dialog">
+      <UniqueIdentifier>{b1af084b-6e10-4e1b-a9b8-f4832b94b7d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\11. QuestManager">
+      <UniqueIdentifier>{35d2ca4b-d887-4873-b3eb-ddb5ae87eda1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\06. UI\09. Quest">
+      <UniqueIdentifier>{51b5bbe7-a546-43f6-af89-2e934f7b6a0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\02. Object\07. Arrow">
+      <UniqueIdentifier>{5a4d28f7-0b09-419a-b3e9-fe17b5f58dd4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Code\01. Design\01. Manager\12. ScoreManager">
+      <UniqueIdentifier>{8ece5887-9b02-4e7c-a9a8-d61e95701192}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Guardian_Tales.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CSingleton.h">
+      <Filter>Code\01. Design\00. Singleton %28end%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainGame.h">
+      <Filter>Code\00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="CKeyManager.h">
+      <Filter>Code\01. Design\01. Manager\00. KeyManager %28end%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CAbstractFactory.h">
+      <Filter>Code\01. Design\02. AbstractFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="CScrollManager.h">
+      <Filter>Code\01. Design\01. Manager\04. ScrollManager %28end%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CBmpManager.h">
+      <Filter>Code\01. Design\01. Manager\05. BmpManager %28end%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyBmp.h">
+      <Filter>Code\01. Design\01. Manager\05. BmpManager %28end%29\00. Bmp %28end%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CObject.h">
+      <Filter>Code\02. Object</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>Code\02. Object\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CObjectManager.h">
+      <Filter>Code\01. Design\01. Manager\01. ObjectManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CRoomManager.h">
+      <Filter>Code\01. Design\01. Manager\03. RoomManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneManager.h">
+      <Filter>Code\01. Design\01. Manager\02. SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene.h">
+      <Filter>Code\03. Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="CRoom.h">
+      <Filter>Code\04. Room</Filter>
+    </ClInclude>
+    <ClInclude Include="CTitle.h">
+      <Filter>Code\03. Scene\01. Title</Filter>
+    </ClInclude>
+    <ClInclude Include="CLogo.h">
+      <Filter>Code\03. Scene\00. Logo</Filter>
+    </ClInclude>
+    <ClInclude Include="CInGame.h">
+      <Filter>Code\03. Scene\02. InGame</Filter>
+    </ClInclude>
+    <ClInclude Include="CEdit.h">
+      <Filter>Code\03. Scene\03. Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="CTileManager.h">
+      <Filter>Code\01. Design\01. Manager\06. TileManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CTile.h">
+      <Filter>Code\05. Tile</Filter>
+    </ClInclude>
+    <ClInclude Include="CUI.h">
+      <Filter>Code\06. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CMap.h">
+      <Filter>Code\06. UI\00. Map</Filter>
+    </ClInclude>
+    <ClInclude Include="CUIManager.h">
+      <Filter>Code\01. Design\01. Manager\08. UIManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CVirtual_Pad.h">
+      <Filter>Code\06. UI\01. Virtual_Pad</Filter>
+    </ClInclude>
+    <ClInclude Include="CItem_Count.h">
+      <Filter>Code\06. UI\02. Item_Count</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonster.h">
+      <Filter>Code\02. Object\01. Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="CGoblin.h">
+      <Filter>Code\02. Object\01. Monster\00. Goblin</Filter>
+    </ClInclude>
+    <ClInclude Include="CColl_Tile.h">
+      <Filter>Code\05. Tile\00. Coll_Tile</Filter>
+    </ClInclude>
+    <ClInclude Include="CTutorial.h">
+      <Filter>Code\04. Room\00. Tutorial</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionManager.h">
+      <Filter>Code\01. Design\01. Manager\07. CollisionManager</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CInteraction_Tile.h">
+      <Filter>Code\05. Tile\01. Interaction_Tile</Filter>
+    </ClInclude>
+    <ClInclude Include="CPuzzle_1.h">
+      <Filter>Code\04. Room\01. Puzzle_1</Filter>
+    </ClInclude>
+    <ClInclude Include="CBoss.h">
+      <Filter>Code\02. Object\01. Monster\03. Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="CMenu_Button.h">
+      <Filter>Code\06. UI\03. Menu_Button</Filter>
+    </ClInclude>
+    <ClInclude Include="CPuzzle_2.h">
+      <Filter>Code\04. Room\02. Puzzle_2</Filter>
+    </ClInclude>
+    <ClInclude Include="CInteractable_Object.h">
+      <Filter>Code\02. Object\02. Interactable Object</Filter>
+    </ClInclude>
+    <ClInclude Include="CBlock.h">
+      <Filter>Code\02. Object\02. Interactable Object\00. Block</Filter>
+    </ClInclude>
+    <ClInclude Include="CSoundManager.h">
+      <Filter>Code\01. Design\01. Manager\10. SoundManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CFight.h">
+      <Filter>Code\04. Room\03. Fight</Filter>
+    </ClInclude>
+    <ClInclude Include="CBoss_Room.h">
+      <Filter>Code\04. Room\04. Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="CHp_Bar.h">
+      <Filter>Code\06. UI\04. Hp_Bar</Filter>
+    </ClInclude>
+    <ClInclude Include="CBomb.h">
+      <Filter>Code\02. Object\05. Bomb</Filter>
+    </ClInclude>
+    <ClInclude Include="CProfile.h">
+      <Filter>Code\06. UI\05. Profile</Filter>
+    </ClInclude>
+    <ClInclude Include="CClear.h">
+      <Filter>Code\03. Scene\04. Clear</Filter>
+    </ClInclude>
+    <ClInclude Include="COver.h">
+      <Filter>Code\03. Scene\05. Over</Filter>
+    </ClInclude>
+    <ClInclude Include="CButton.h">
+      <Filter>Code\02. Object\02. Interactable Object\02. Button</Filter>
+    </ClInclude>
+    <ClInclude Include="CGate.h">
+      <Filter>Code\02. Object\02. Interactable Object\03. Gate</Filter>
+    </ClInclude>
+    <ClInclude Include="CItem.h">
+      <Filter>Code\02. Object\03. Item</Filter>
+    </ClInclude>
+    <ClInclude Include="CInventory.h">
+      <Filter>Code\06. UI\06. Inventory</Filter>
+    </ClInclude>
+    <ClInclude Include="CEffect.h">
+      <Filter>Code\02. Object\06. CEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="CRock.h">
+      <Filter>Code\02. Object\02. Interactable Object\01. Rock</Filter>
+    </ClInclude>
+    <ClInclude Include="CWave_UI.h">
+      <Filter>Code\06. UI\07. Wave</Filter>
+    </ClInclude>
+    <ClInclude Include="CMoument.h">
+      <Filter>Code\02. Object\02. Interactable Object\04. Moument</Filter>
+    </ClInclude>
+    <ClInclude Include="CDialog.h">
+      <Filter>Code\06. UI\08. Dialog</Filter>
+    </ClInclude>
+    <ClInclude Include="CNPC.h">
+      <Filter>Code\02. Object\04. NPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuestManager.h">
+      <Filter>Code\01. Design\01. Manager\11. QuestManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuest_UI.h">
+      <Filter>Code\06. UI\09. Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="CArrow.h">
+      <Filter>Code\02. Object\07. Arrow</Filter>
+    </ClInclude>
+    <ClInclude Include="CScoreManager.h">
+      <Filter>Code\01. Design\01. Manager\12. ScoreManager</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Guardian_Tales.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainGame.cpp">
+      <Filter>Code\00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CKeyManager.cpp">
+      <Filter>Code\01. Design\01. Manager\00. KeyManager %28end%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CScrollManager.cpp">
+      <Filter>Code\01. Design\01. Manager\04. ScrollManager %28end%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CBmpManager.cpp">
+      <Filter>Code\01. Design\01. Manager\05. BmpManager %28end%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyBmp.cpp">
+      <Filter>Code\01. Design\01. Manager\05. BmpManager %28end%29\00. Bmp %28end%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CObject.cpp">
+      <Filter>Code\02. Object</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>Code\02. Object\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CObjectManager.cpp">
+      <Filter>Code\01. Design\01. Manager\01. ObjectManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CRoomManager.cpp">
+      <Filter>Code\01. Design\01. Manager\03. RoomManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneManager.cpp">
+      <Filter>Code\01. Design\01. Manager\02. SceneManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene.cpp">
+      <Filter>Code\03. Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="CRoom.cpp">
+      <Filter>Code\04. Room</Filter>
+    </ClCompile>
+    <ClCompile Include="CTitle.cpp">
+      <Filter>Code\03. Scene\01. Title</Filter>
+    </ClCompile>
+    <ClCompile Include="CLogo.cpp">
+      <Filter>Code\03. Scene\00. Logo</Filter>
+    </ClCompile>
+    <ClCompile Include="CInGame.cpp">
+      <Filter>Code\03. Scene\02. InGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CEdit.cpp">
+      <Filter>Code\03. Scene\03. Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="CTileManager.cpp">
+      <Filter>Code\01. Design\01. Manager\06. TileManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CTile.cpp">
+      <Filter>Code\05. Tile</Filter>
+    </ClCompile>
+    <ClCompile Include="CUI.cpp">
+      <Filter>Code\06. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CMap.cpp">
+      <Filter>Code\06. UI\00. Map</Filter>
+    </ClCompile>
+    <ClCompile Include="CUIManager.cpp">
+      <Filter>Code\01. Design\01. Manager\08. UIManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CVirtual_Pad.cpp">
+      <Filter>Code\06. UI\01. Virtual_Pad</Filter>
+    </ClCompile>
+    <ClCompile Include="CItem_Count.cpp">
+      <Filter>Code\06. UI\02. Item_Count</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonster.cpp">
+      <Filter>Code\02. Object\01. Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="CGoblin.cpp">
+      <Filter>Code\02. Object\01. Monster\00. Goblin</Filter>
+    </ClCompile>
+    <ClCompile Include="CColl_Tile.cpp">
+      <Filter>Code\05. Tile\00. Coll_Tile</Filter>
+    </ClCompile>
+    <ClCompile Include="CTutorial.cpp">
+      <Filter>Code\04. Room\00. Tutorial</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionManager.cpp">
+      <Filter>Code\01. Design\01. Manager\07. CollisionManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CInteraction_Tile.cpp">
+      <Filter>Code\05. Tile\01. Interaction_Tile</Filter>
+    </ClCompile>
+    <ClCompile Include="CPuzzle_1.cpp">
+      <Filter>Code\04. Room\01. Puzzle_1</Filter>
+    </ClCompile>
+    <ClCompile Include="CBoss.cpp">
+      <Filter>Code\02. Object\01. Monster\03. Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="CMenu_Button.cpp">
+      <Filter>Code\06. UI\03. Menu_Button</Filter>
+    </ClCompile>
+    <ClCompile Include="CPuzzle_2.cpp">
+      <Filter>Code\04. Room\02. Puzzle_2</Filter>
+    </ClCompile>
+    <ClCompile Include="CInteractable_Object.cpp">
+      <Filter>Code\02. Object\02. Interactable Object</Filter>
+    </ClCompile>
+    <ClCompile Include="CBlock.cpp">
+      <Filter>Code\02. Object\02. Interactable Object\00. Block</Filter>
+    </ClCompile>
+    <ClCompile Include="CSoundManager.cpp">
+      <Filter>Code\01. Design\01. Manager\10. SoundManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CFight.cpp">
+      <Filter>Code\04. Room\03. Fight</Filter>
+    </ClCompile>
+    <ClCompile Include="CBoss_Room.cpp">
+      <Filter>Code\04. Room\04. Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="CHp_Bar.cpp">
+      <Filter>Code\06. UI\04. Hp_Bar</Filter>
+    </ClCompile>
+    <ClCompile Include="CBomb.cpp">
+      <Filter>Code\02. Object\05. Bomb</Filter>
+    </ClCompile>
+    <ClCompile Include="CProfile.cpp">
+      <Filter>Code\06. UI\05. Profile</Filter>
+    </ClCompile>
+    <ClCompile Include="CClear.cpp">
+      <Filter>Code\03. Scene\04. Clear</Filter>
+    </ClCompile>
+    <ClCompile Include="COver.cpp">
+      <Filter>Code\03. Scene\05. Over</Filter>
+    </ClCompile>
+    <ClCompile Include="CButton.cpp">
+      <Filter>Code\02. Object\02. Interactable Object\02. Button</Filter>
+    </ClCompile>
+    <ClCompile Include="CGate.cpp">
+      <Filter>Code\02. Object\02. Interactable Object\03. Gate</Filter>
+    </ClCompile>
+    <ClCompile Include="CItem.cpp">
+      <Filter>Code\02. Object\03. Item</Filter>
+    </ClCompile>
+    <ClCompile Include="CInventory.cpp">
+      <Filter>Code\06. UI\06. Inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="CEffect.cpp">
+      <Filter>Code\02. Object\06. CEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="CRock.cpp">
+      <Filter>Code\02. Object\02. Interactable Object\01. Rock</Filter>
+    </ClCompile>
+    <ClCompile Include="CWave_UI.cpp">
+      <Filter>Code\06. UI\07. Wave</Filter>
+    </ClCompile>
+    <ClCompile Include="CMoument.cpp">
+      <Filter>Code\02. Object\02. Interactable Object\04. Moument</Filter>
+    </ClCompile>
+    <ClCompile Include="CDialog.cpp">
+      <Filter>Code\06. UI\08. Dialog</Filter>
+    </ClCompile>
+    <ClCompile Include="CNPC.cpp">
+      <Filter>Code\02. Object\04. NPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuestManager.cpp">
+      <Filter>Code\01. Design\01. Manager\11. QuestManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuest_UI.cpp">
+      <Filter>Code\06. UI\09. Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="CArrow.cpp">
+      <Filter>Code\02. Object\07. Arrow</Filter>
+    </ClCompile>
+    <ClCompile Include="CScoreManager.cpp">
+      <Filter>Code\01. Design\01. Manager\12. ScoreManager</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Guardian_Tales.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="Guardian_Tales.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="..\..\..\..\..\..\..\..\..\Downloads\Logo.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="..\..\..\..\..\..\..\..\..\..\..\..\Downloads\App Icon.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="icon1.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="icon2.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
